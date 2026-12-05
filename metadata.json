@@ -1,0 +1,8 @@
+{
+  "name": "Sentinel SAST",
+  "description": "Static Application Security Testing workbench for contextual data-flow vulnerability auditing, exploitability triage, and zero-trust remediation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
