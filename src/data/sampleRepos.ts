@@ -33,7 +33,7 @@ export const SAMPLE_REPOSITORIES: SampleRepository[] = [
         language: 'typescript',
         content: `export const APP_CONFIG = {
   jwtSigningSecret: "DEMO-FAKE-jwt-signing-secret-not-a-real-key",
-  stripeSecretKey: "sk_live_51N9xYzFakeExampleSecretKey0011223344",
+  stripeSecretKey: "DEMO-FAKE-stripe-secret-not-a-real-key",
   internalWebhookToken: process.env.WEBHOOK_TOKEN || "dev-fallback-token-2026",
   tokenTtlSeconds: 86400,
 };`,
