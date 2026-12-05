@@ -32,7 +32,7 @@ export const SAMPLE_REPOSITORIES: SampleRepository[] = [
         path: 'src/config/secrets.ts',
         language: 'typescript',
         content: `export const APP_CONFIG = {
-  jwtSigningSecret: "sk_live_prod_98a7f6c54e3210b98a7f6c54e3210b98",
+  jwtSigningSecret: "DEMO-FAKE-jwt-signing-secret-not-a-real-key",
   stripeSecretKey: "sk_live_51N9xYzFakeExampleSecretKey0011223344",
   internalWebhookToken: process.env.WEBHOOK_TOKEN || "dev-fallback-token-2026",
   tokenTtlSeconds: 86400,
